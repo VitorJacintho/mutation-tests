@@ -1,0 +1,6 @@
+
+## Rodar testes
+
+npm run test
+
+npm run mutate
